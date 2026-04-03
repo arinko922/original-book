@@ -1,0 +1,84 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>静香書店 オリジナルサイト</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <link rel="shortcut icon" href="img/logo.png" />
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>
+        <a href="index.html"><img src="img/logo.png" /></a>
+      </h1>
+    </header>
+
+    <main class="bg-brown">
+      <div class="menu-wrapper contact">
+        <h2 class="company-title">お問い合わせ</h2>
+        <ul class="contact-wrapper">
+          <li>
+            ・静香書店に関するお問い合わせはこちらにて必要事項をご記入の上お送りください。
+          </li>
+          <li>・お問い合わせ前に「よくある質問」をご確認ください。</li>
+          <li>・回答にはお時間をいただく場合がございます。</li>
+          <li>
+            ・頂いた個人情報はお問い合わせの回答にのみ使用させていただきます。
+          </li>
+          <li>・メールアドレスの入力間違いがないようご確認ください。</li>
+        </ul>
+
+        <dl class="contact-input-wrapper">
+          <dt>お問い合わせ内容</dt>
+          <dd>
+            <select id="pull-down" class="custom-select">
+              <option value="">選択してください</option>
+              <option value="order">注文について</option>
+              <option value="delivery">配送について</option>
+              <option value="payment">支払いについて</option>
+            </select>
+          </dd>
+          <dt>名前</dt>
+          <dd><input type="text" id="contact-name" /></dd>
+          <dt>返信先メールアドレス</dt>
+          <dd><input type="email" id="contact-email" /></dd>
+          <dt>お問い合わせ内容詳細</dt>
+          <dd>
+            <textarea id="contact-text"></textarea>
+          </dd>
+        </dl>
+
+        <div class="contact-btn">
+          <p>入力した内容に間違いはありませんか？</p>
+          <div class="submit-btn">
+            <input class="submit" type="button" value="送信する" />
+          </div>
+        </div>
+
+        <div class="btn-wrapper">
+          <a class="btn btn-home contact-home" href="index.html"
+            >ホームに戻る</a
+          >
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <ul class="footer-list">
+        <li><a href="company.html">会社概要</a></li>
+        <li><a href="faq.html">よくある質問</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+      <p>&copy; 静香書店</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/progressbar.js/1.1.0/progressbar.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

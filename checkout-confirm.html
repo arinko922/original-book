@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>静香書店 オリジナルサイト</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <link rel="shortcut icon" href="img/logo.png" />
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>
+        <a href="index.html"><img src="img/logo.png" /></a>
+      </h1>
+    </header>
+
+    <main class="checkout-page">
+      <div class="checkout-wrapper confirm">
+        <h2 class="checkout-title">入力内容確認</h2>
+        <div class="text-item">
+          <h3>変な家２&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;~11の間取り図~</h3>
+          <dl>
+            <dt>購入金額</dt>
+            <dd>1650円(税込)</dd>
+            <dt>購入者氏名</dt>
+            <dd><span id="name"></span></dd>
+            <dt>お届け先住所</dt>
+            <dd><span placeholder="〒" id="post-code"></span></dd>
+            <dt></dt>
+            <dd><span id="adress"></span></dd>
+            <dt>メールアドレス</dt>
+            <dd><span id="email"></span></dd>
+            <dt>電話番号</dt>
+            <dd><span id="tel"></span></dd>
+          </dl>
+
+          <div class="confirm-text">
+            <p>入力内容に間違いがないかご確認をお願いいたします</p>
+          </div>
+          <div class="btn-wrapper">
+            <a class="btn" href="checkout.html">入力画面に戻る</a>
+            <a class="btn" href="checkout-complete.html">購入する</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <ul class="footer-list">
+        <li><a href="company.html">会社概要</a></li>
+        <li><a href="faq.html">よくある質問</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+      <p>&copy; 静香書店</p>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/progressbar.js/1.1.0/progressbar.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

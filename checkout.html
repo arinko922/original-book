@@ -1,0 +1,84 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>静香書店 オリジナルサイト</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <link rel="shortcut icon" href="img/logo.png" />
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>
+        <a href="index.html"><img src="img/logo.png" /></a>
+      </h1>
+    </header>
+
+    <main class="checkout-page">
+      <div class="checkout-wrapper checkout">
+        <h2 class="checkout-title">
+          レジ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 必要事項入力画面 -
+        </h2>
+        <div class="text-item">
+          <p>下記の注意事項をお読みください。</p>
+          <ul>
+            <li>
+              ・支払方法は当社指定口座への振り込みになります。購入完了後、確認完了メールを口座詳細を添付してお送りいたしますので、ご確認をお願いいたします。
+            </li>
+            <li>
+              ・お振り込みは確認完了メール送付後7日以内にお願いいたします。
+            </li>
+            <li>
+              ・頂いた個人情報は、商品の発送または発送時の緊急事態時のご連絡のみ使用いたします。
+            </li>
+            <li>
+              ・キャンセルまたは入力内容の変更等はお振込み後、ご変更できません。
+            </li>
+            <li>
+              ・送料は0円ですが、お振込み手数料はご購入者様負担となります。
+            </li>
+          </ul>
+        </div>
+        <div class="text-item">
+          <h3 class="product-name"></h3>
+          <dl>
+            <dt>購入金額</dt>
+            <dd class="price"></dd>
+            <dt>購入者氏名</dt>
+            <dd><input type="text" id="name" /></dd>
+            <dt>お届け先住所</dt>
+            <dd>
+              <input type="text" placeholder="〒" id="post-code" />
+            </dd>
+            <dt></dt>
+            <dd><textarea id="adress"></textarea></dd>
+            <dt>メールアドレス</dt>
+            <dd><input type="email" id="email" /></dd>
+            <dt>電話番号</dt>
+            <dd><input type="tel" id="tel" /></dd>
+          </dl>
+          <div class="btn-wrapper">
+            <a class="btn" href="javascript:history.back();">本の詳細に戻る</a>
+            <a class="btn" href="checkout-confirm.html">確認画面に進む</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <ul class="footer-list">
+        <li><a href="company.html">会社概要</a></li>
+        <li><a href="faq.html">よくある質問</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+      <p>&copy; 静香書店</p>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/progressbar.js/1.1.0/progressbar.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
