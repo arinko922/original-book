@@ -140,7 +140,7 @@ header {
 }
 
 h1 {
-  width: 150px;
+  width: clamp(70px, 10vw, 150px);
   height: auto;
   position: fixed;
   top: 0;
@@ -622,8 +622,7 @@ footer p {
 .footer-line {
   max-width: 1000px;
   margin: 0 auto;
-  padding-top: 80px;
-  padding-bottom: 60px;
+  padding: 80px 20px 60px 20px;
 }
 
 .footer-list {
@@ -632,6 +631,7 @@ footer p {
   gap: 60px;
   font-size: 12px;
   padding-top: 40px;
+  padding-inline: 20px;
 }
 .footer-list li {
   position: relative;
@@ -1495,14 +1495,24 @@ h4::before {
 }
 @media (max-width: 768px) {
   .site-title {
-    font-size: 60px;
+    font-size: 30px;
   }
   .lead {
-    padding-inline: 30px;
+    padding-inline: 0;
   }
   .lead p {
-    top: 45%;
-    font-size: 12px;
+    top: 42%;
+    font-size: 8px;
+  }
+  .recommend-title,
+  .popular h2,
+  .review h2,
+  .category h2 {
+    font-size: 16px;
+    padding-inline: 10px;
+  }
+  .section-wrapper {
+    padding: 60px 10px;
   }
   .checkout-wrapper .btn {
     width: 200px;
@@ -1562,5 +1572,65 @@ h4::before {
   }
   .review-content dl {
     margin-block: 0px;
+  }
+  .popular-wrapper {
+    padding-inline: 0;
+  }
+  .review-content {
+    height: auto;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .review-content li:first-child,
+  .review-content li:last-child {
+    width: 100%;
+  }
+  .category-page {
+    gap: 50px 5px;
+  }
+  .category-btn {
+    padding-inline: 10px;
+  }
+  .category-btn li {
+    width: 100px;
+    height: 100px;
+  }
+  .category-page li:nth-child(3n+1):after {
+    width: calc(300% + 70px);
+    height: 20px;
+    bottom: -10px;
+  }
+  .category-title {
+    font-size: 16px;
+  }
+  .footer-list {
+    font-size: 10px;
+    gap: 30px;
+  }
+  .category-btn li:nth-child(2)::before {
+    bottom: -100%;
+  }
+  .item-wrapper {
+    padding-inline: 0;
+  }
+  .item-wrapper .text-item {
+    padding-inline: 10px;
+  }
+  .item-wrapper p,
+  .item-wrapper dl {
+    font-size: 14px;
+  }
+  .item-wrapper .text-item dt {
+    width: 25%;
+  }
+  .item-wrapper .text-item dd {
+    width: 75%;
+    padding-left: 5px;
+  }
+  .checkout-wrapper .text-item {
+    padding-inline: 10px;
+  }
+  .contact-btn p::after {
+    top: -200%;
   }
 }/*# sourceMappingURL=style.css.map */

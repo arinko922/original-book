@@ -119,7 +119,7 @@ $(function () {
       text: {
         style: {
           color: "#000000",
-          fontSize: "40px",
+          fontSize: "20px",
           whiteSpace: "nowrap",
         },
         autoStyleContainer: false,
